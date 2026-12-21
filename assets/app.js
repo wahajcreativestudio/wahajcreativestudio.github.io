@@ -101,7 +101,7 @@
       return 'طلب جملة · TORVA\n━━━━━━━━━━\n' + sku + ' · ' + p.name + ' · ' + p.colors[st.c].name + '\n' + line + '\n= ' + n + ' ' + pairsWord(n) +
         '\n━━━━━━━━━━\nالمجموع: ' + n + ' ' + pairsWord(n) + '\nالمحل: ' + shop + ' · ' + city +
         '\nالرابط:\n' + LTR(location.origin + location.pathname.replace(/\/$/, '')) +
-        (CFG.demo ? '\n(طلب تجريبي من ملف أعمال SAMA)' : '');
+        (CFG.demo ? '\n(طلب تجريبي من ملف أعمال SIMA)' : '');
     }
     function update() {
       var n = pairs();
