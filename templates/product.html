@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-root="{{ROOT}}" data-sku="{{SKU}}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{SKU}} · TORVA كتالوج الجملة (تجريبي)</title>
+<meta name="description" content="صفحة منتج تجريبية {{SKU}} · TORVA للأحذية بالجملة · ملف أعمال SAMA. كل البيانات للعرض فقط.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0F1012">
+<link rel="icon" href="{{ROOT}}assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@125,700;125,900&family=Alexandria:wght@700&family=IBM+Plex+Sans+Arabic:wght@400;600&family=IBM+Plex+Mono:wght@500;600&display=swap">
+<link rel="stylesheet" href="{{ROOT}}assets/style.css">
+</head>
+<body>
+<div class="demo" data-demo>صفحة تجريبية لملف أعمال SAMA · كل البيانات والأسعار للعرض فقط</div>
+<header><div class="wrap wide"><a class="brand" href="{{ROOT}}" aria-label="TORVA · كتالوج الجملة"><svg width="34" height="34" viewBox="0 0 100 100" aria-hidden="true"><rect width="100" height="100" rx="22" fill="#EEE8DD"/><polygon points="24,22 84,22 77.5,40 17.5,40" fill="#0F1012"/><polygon points="44,40 62,40 47.4,80 29.4,80" fill="#0F1012"/><polygon points="64,62 84,62 77.5,80 57.5,80" fill="#D6F24A"/></svg><span class="wm">TORVA</span><span class="blk"></span></a><a class="back" href="{{ROOT}}">كتالوج الجملة</a></div></header>
+
+<div class="layout">
+<section class="gal" aria-label="صور المنتج">
+  <div class="track" id="track" tabindex="0"></div>
+  <span class="tag" data-demo>صورة توضيحية · DEMO</span>
+  <div class="nav"><button id="prev" aria-label="الصورة السابقة">→</button><button id="next" aria-label="الصورة التالية">←</button></div>
+  <div class="dots" id="dots"></div>
+</section>
+
+<div>
+<main><div class="wrap info">
+  <div class="top"><div><div class="sku mono" id="sku">{{SKU}}</div><h1 style="font-size:24px;margin-top:8px" id="name"></h1><div class="meta" id="meta"></div></div><span class="pill" id="avail"><i></i><span></span></span></div>
+
+  <div class="card"><div class="lbl">اللون الظاهر في الصور</div><div class="cols" id="colors"></div></div>
+
+  <div class="card price">
+    <div><div class="lbl">سعر الزوج</div><strong class="mono" id="pp"></strong><span class="note" data-demo>سعر تجريبي</span></div>
+    <div><div class="lbl">الحد الأدنى للطلب</div><strong>كرتونة واحدة</strong><span class="note"><span class="mono" id="cp1"></span> أزواج · مقاس لكل زوج</span></div>
+  </div>
+
+  <div class="card" style="display:flex;flex-direction:column;gap:12px">
+    <div class="lbl" style="margin:0">طريقة الطلب</div>
+    <div class="seg"><button id="mCarton" aria-pressed="true">كرتونة كاملة</button><button id="mCustom" aria-pressed="false">مقاسات مخصّصة</button></div>
+    <div id="cartonBox" class="step"><span>عدد الكراتين <span class="note">(<span class="mono" id="range"></span>، زوج لكل مقاس)</span></span><div><button id="cMinus" aria-label="إنقاص كرتونة">−</button><b id="cN" aria-live="polite">1</b><button class="plus" id="cPlus" aria-label="زيادة كرتونة">+</button></div></div>
+    <div id="customBox" hidden><div class="sizes" id="sizes"></div><p class="note" style="margin:8px 0 0">الحد الأدنى للمقاسات المخصّصة: <span class="mono" id="cp2"></span> أزواج.</p></div>
+  </div>
+  <div class="tot" aria-live="polite"><span>المجموع: <strong id="pairs"></strong> <span id="pw"></span></span><span>≈ <span class="mono" id="sum"></span> <span class="note" style="color:#A3A7AE" data-demo>تجريبي</span></span></div>
+</div></main>
+
+<section class="wrap order">
+  <h2 style="font-size:20px">أرسل الطلب</h2>
+  <div class="fields"><label for="shop">اسم المحل<input id="shop" autocomplete="organization" placeholder="مثال: محل النور"></label><label for="city">المدينة<input id="city" autocomplete="address-level2" placeholder="مثال: حمص"></label></div>
+  <a class="wa" id="wa" href="#" target="_blank" rel="noopener">إرسال الطلب عبر واتساب</a>
+  <div class="contact" id="contact"></div>
+  <p class="note" style="margin:0" id="waNote"></p>
+  <div class="msg"><div class="row" style="margin-bottom:8px"><span style="color:#8696A0;font-size:13px">معاينة الرسالة · تُكتب تلقائياً</span><button class="copy" id="copy">نسخ</button></div><pre id="msg"></pre></div>
+</section>
+</div>
+</div>
+
+<footer><div class="wrap">
+  <div><b style="color:var(--bo)">رابط ثابت لكل كود.</b> هذه الصفحة تُفتح من QR ملصق الكرتونة على الرابط <code class="mono">/p/{{SKU}}</code>. عند الانتقال إلى نطاق TORVA الخاص يبقى المسار والكود نفسهما.</div>
+  <div>عرض تصوّري لملف أعمال <span class="lat">SAMA</span> · الصور مراجع توضيحية · العلامات التجارية ملك لأصحابها ولا توجد شراكة رسمية مع <span class="lat">TORVA</span>.</div>
+</div></footer>
+<noscript><p class="wrap">هذه الصفحة تحتاج JavaScript لعرض المنتج.</p></noscript>
+<script src="{{ROOT}}assets/config.js"></script>
+<script src="{{ROOT}}assets/app.js"></script>
+</body>
+</html>

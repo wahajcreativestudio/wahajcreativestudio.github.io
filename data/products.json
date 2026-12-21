@@ -1,0 +1,27 @@
+{
+  "SHO-001": {
+    "name": "موديل تجريبي",
+    "category": "LIFESTYLE",
+    "type": "سنيكرز",
+    "cartonPairs": 6,
+    "sizes": [40, 41, 42, 43, 44, 45],
+    "pricePerPair": 12.00,
+    "currency": "USD",
+    "availability": "in_stock",
+    "demo": true,
+    "colors": [
+      {
+        "name": "أسود",
+        "hex": "#0F1012",
+        "images": ["img/sho-001/black-1.webp", "img/sho-001/black-2.webp", "img/sho-001/black-3.webp"],
+        "thumb": "img/sho-001/black-thumb.webp"
+      },
+      {
+        "name": "رمادي",
+        "hex": "#9A9EA6",
+        "images": ["img/sho-001/grey-1.webp", "img/sho-001/grey-2.webp", "img/sho-001/grey-3.webp"],
+        "thumb": "img/sho-001/grey-thumb.webp"
+      }
+    ]
+  }
+}
