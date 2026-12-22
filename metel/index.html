@@ -28,8 +28,8 @@ main{padding:14px 16px 0}
 .slip>.p{position:relative;padding:42px 22px 24px}
 /* paper and shadow sit on their own layers, so no effect is ever applied to the text */
 .slip>.p::before{content:"";position:absolute;inset:0;z-index:-1;background:url(a/paper.jpg) center/100% 100%;
--webkit-mask:radial-gradient(circle at 50% 0,transparent 4px,#000 4.7px) 0 0/15px 10px repeat-x,linear-gradient(#000 0 0) 0 9.5px/100% calc(100% - 9.5px) no-repeat;
-mask:radial-gradient(circle at 50% 0,transparent 4px,#000 4.7px) 0 0/15px 10px repeat-x,linear-gradient(#000 0 0) 0 9.5px/100% calc(100% - 9.5px) no-repeat}
+-webkit-mask:radial-gradient(circle at 50% 0,transparent 4px,#000 4.7px) 0 0/15px 10px repeat-x,linear-gradient(#000 0 0) 0 6px/100% calc(100% - 6px) no-repeat;
+mask:radial-gradient(circle at 50% 0,transparent 4px,#000 4.7px) 0 0/15px 10px repeat-x,linear-gradient(#000 0 0) 0 6px/100% calc(100% - 6px) no-repeat}
 .slip::after{content:"";position:absolute;inset:16px -3px -7px 7px;z-index:-2;box-shadow:0 0 12px 3px rgba(20,3,6,.6);background:rgba(20,3,6,.6)}
 .slip::before{content:"";position:absolute;z-index:1;top:11px;left:50%;width:26px;height:26px;margin-left:-13px;background:url(a/nail.png) center/contain no-repeat;filter:drop-shadow(2px 3px 2px rgba(40,15,5,.55))}
 .t1{transform:rotate(-.7deg)}.t2{transform:rotate(.6deg)}.t3{transform:rotate(-.4deg)}
